@@ -2,6 +2,10 @@
 
 One or two lines per version, newest first. Git keeps the full notes of every release.
 
+## 2.1.1 — 2026-12-10
+
+fibery-architect follows formula tools v2: the model writes the formula expression and passes it as `formula`, and `description` is only the text people see on the field. Formula timing in scripts is 2 to 4 s.
+
 ## 2.1.0 — 2026-11-20
 
 fibery-health is one page, 17K in place of 63K. The fixed facts script and the overview script are gone: the page says what to look for and how to read what Fibery doesn't show otherwise (formulas it switched off, when a field was added, deactivated owners, the other side of a relation), and the model writes a few short scripts for the Space in front of it. When a script can't run it goes on with direct reads. Drafted descriptions are now a safe fix.
