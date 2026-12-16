@@ -2,6 +2,10 @@
 
 One or two lines per version, newest first. Git keeps the full notes of every release.
 
+## 2.1.2 — 2026-12-16
+
+fibery-architect keeps an amount of time (time spent, a time estimate, the length of a call) in a duration field, not in a number with a unit. In a report it divides a duration by 3600000 to show hours.
+
 ## 2.1.1 — 2026-12-10
 
 fibery-architect follows formula tools v2: the model writes the formula expression and passes it as `formula`, and `description` is only the text people see on the field. Formula timing in scripts is 2 to 4 s.
