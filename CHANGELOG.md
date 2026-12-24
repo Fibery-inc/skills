@@ -2,6 +2,10 @@
 
 One or two lines per version, newest first. Git keeps the full notes of every release.
 
+## 2.1.3 — 2026-12-24
+
+fibery-architect follows the new formula values in automations: the model writes the formula itself, so the "Use exactly this Fibery formula" workaround is gone, and it reads the automation formulas guide before the build. A percent formula is no longer multiplied by 100: Fibery's formulas guide says how to make it.
+
 ## 2.1.2 — 2026-12-16
 
 fibery-architect keeps an amount of time (time spent, a time estimate, the length of a call) in a duration field, not in a number with a unit. In a report it divides a duration by 3600000 to show hours.
