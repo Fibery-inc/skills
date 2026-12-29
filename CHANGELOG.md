@@ -2,6 +2,10 @@
 
 One or two lines per version, newest first. Git keeps the full notes of every release.
 
+## 2.2.0 — 2026-12-29
+
+fibery-architect is now the Fibery workspace guide: what to build and why, for a new Space, an improvement or an extension. How to call the tools is left to Fibery MCP's own guides.
+
 ## 2.1.2 — 2026-12-16
 
 fibery-architect keeps an amount of time (time spent, a time estimate, the length of a call) in a duration field, not in a number with a unit. In a report it divides a duration by 3600000 to show hours.
